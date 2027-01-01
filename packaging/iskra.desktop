@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Искра
+Comment=Локальный голосовой ассистент
+Exec=iskra daemon
+Type=Application
+X-KDE-StartupNotify=false
+NoDisplay=true

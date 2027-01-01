@@ -84,6 +84,18 @@ cd cotassist
 makepkg -si
 ```
 
+AppImage для x86_64 (требуется `appimagetool` из AppImageKit; если его runtime не скачивается
+автоматически, передайте путь к `runtime-x86_64` из `AppImage/type2-runtime`):
+
+```bash
+APPIMAGE_RUNTIME=/путь/к/runtime-x86_64 \
+packaging/build-appimage.sh
+```
+
+Файл появится в `target/iskra-<версия>-x86_64.AppImage`. В образ включено само приложение,
+но не внешние offline-движки; `llama-cli`, `whisper-cli`, PipeWire и необязательные TTS-пакеты
+должны быть установлены в системе. Образ собран на glibc-системе и требует совместимую glibc.
+
 Полезные необязательные пакеты:
 
 ```bash
